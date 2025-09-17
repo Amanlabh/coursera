@@ -38,4 +38,4 @@ npm-debug.log*
 !dist/
 !CourseraSpeedLearner_v*.zip
 !DISTRIBUTION_INSTRUCTIONS.md
-!PUBLIC_README.md
+!README.md
