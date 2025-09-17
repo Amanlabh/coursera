@@ -1,0 +1,41 @@
+# Keep source code private - only distribution files will be public
+
+# Source code files (private)
+manifest.json
+content.js
+popup.html
+popup.js
+background.js
+icon.svg
+
+# Development files
+package_extension.sh
+install_extension.sh
+README.md
+install.md
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Distribution files (these will be public)
+!dist/
+!CourseraSpeedLearner_v*.zip
+!DISTRIBUTION_INSTRUCTIONS.md
+!PUBLIC_README.md
